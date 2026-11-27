@@ -1,0 +1,38 @@
+#clock-container {
+    font-family: "Caveat", cursive;
+    height: 40%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#clock-time-div {
+    font-size: 50px;
+    font-weight: 300;
+}
+
+#clock-date-div {
+    font-size: 20px;
+    font-weight: 100;
+}
+
+#clock-content-div {
+    width: 60%;
+    display: flex;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    flex-direction: column;
+    padding: 14px;
+    border-radius: 5px;
+    align-items: center;
+
+
+    mask-image: linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%);
+    mask-composite: intersect;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%);
+    -webkit-mask-composite: destination-in;
+}

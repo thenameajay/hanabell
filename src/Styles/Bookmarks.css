@@ -1,0 +1,132 @@
+h2{
+    font-size: -webkit-xxx-large;
+}
+#bookmarks-container {
+    width: 70%;
+    height: 85%;
+    padding-top: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bookmarks-list {
+    list-style: none;
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: row;
+    align-content: flex-start;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.bookmark-entry-fields {
+    outline: none;
+    width: 80%;
+    background-color: #0000003d;
+    height: 20px;
+    color: white;
+    font-size: 14px;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 1px 10px;
+}
+
+#add-bookmark-form {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bookmark-entry-fields-container {
+    width: 70%;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.bookmark-li-items {
+    width: 70px;
+    height: 85px;
+    margin: 20px;
+    padding: 0 10px;
+    border-radius: 15px;
+}
+
+.bookmark-li-items:hover {
+    background: #ffffff26;
+    backdrop-filter: blur(10px);
+}
+
+.bookmark-link {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+.bookmark-link-inner {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bookmark-logo-container {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.bookmark-logo-img {
+    display: flex;
+    font-size: 30px;
+    border-radius: 5px;
+    height: 70%;
+    width: 70%;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-button-container {
+    display: flex;
+    width: 10%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bookmark-menu-svg {
+    height: 15px;
+}
+
+.bookmark-menu-button {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: 0px;
+}
+
+.bookmark-name {
+    /* height: 40%; */
+    width: 100%;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    font-size: 14px;
+    display: inline-block;
+}

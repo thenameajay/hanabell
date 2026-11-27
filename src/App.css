@@ -1,0 +1,73 @@
+#outer-container {
+    display: flex;
+    height: 100%;
+    /* Full viewport height */
+    width: 100%;
+    /* Full viewport width */
+}
+
+#left-container {
+    height: 100%;
+    width: 30%;
+}
+
+#right-container {
+    height: 100%;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#settings-container {
+    width: 90%;
+    height: 5%;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+}
+
+.settings-btn {
+    cursor: pointer;
+    margin-right: 2px;
+    height: 80%;
+    width: 50px;
+    background-color: #0000005e;
+    border: 0px;
+}
+
+.settings-btn:hover {
+    background-color: #00000080;
+}
+
+.theme-btns {
+    padding: 5px 8px;
+    margin: 5px 5px;
+    background-color: #00000045;
+    color: #ffffff;
+    border: 0px;
+    cursor: pointer;
+}
+
+.theme-btns:hover {
+    background-color: #00000080;
+}
+
+#api-tester-outer-div {
+    height: 30%;
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    overflow-y: scroll;
+
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+
+    mask-image: linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%);
+    mask-composite: intersect;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 20%, black 80%, transparent 100%),
+        linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%);
+    -webkit-mask-composite: destination-in;
+}

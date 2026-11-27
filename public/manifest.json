@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "Hanabell Productivity Tab",
+    "short_name": "Hanabell",
+    "version": "1.2",
+    "description": "A beautiful new tab replacement with productivity tools.",
+    "chrome_url_overrides": {
+        "newtab": "index.html"
+    },
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "https://*/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_title": "Hanabell: Productivity Tab"
+    },
+    "icons": {
+        "96": "hanabell-96x96.png",
+        "192": "hanabell-192x192.png",
+        "512": "hanabell-512x512.png"
+    }
+}
