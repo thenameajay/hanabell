@@ -25,10 +25,10 @@ const Thoughts = () => {
             <div id='thoughts-content-div'>
                 <div id='thoughts-content'>
                     <p id='thoughts-text'>
-                        "{currentThought.quoteText}"
+                        "{currentThought.quote}"
                     </p>
                     <p id='thoughts-author'>
-                        - {currentThought.quoteAuthor}
+                        - {currentThought.character}
                     </p>
                 </div>
             </div>
