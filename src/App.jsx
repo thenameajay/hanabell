@@ -30,7 +30,7 @@ function App() {
       const db = await initDB();
       const blob = await db.get(STORE_NAME, 'background');
 
-      if (blob?.type === 'video/mp4') {
+      if (blob?.type === 'video/mp4' || blob?.type == 'video/webm') {
         setVideoURL(URL.createObjectURL(blob));
         setBgSrc(null);
       } else if (blob?.type.startsWith('image/')) {
